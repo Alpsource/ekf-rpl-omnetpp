@@ -1,0 +1,48 @@
+# --- Dependencies ---
+# Ignore the standard INET framework (User must install/link this separately)
+inet/
+
+# --- OMNeT++ Build Artifacts ---
+# Ignore generated Makefiles (Re-generate these with 'make makefiles')
+Makefile
+makefrag
+
+# Ignore compiler output folders
+out/
+debug/
+release/
+
+# Ignore compiled object files and libraries
+*.o
+*.obj
+*.so
+*.dll
+*.dylib
+*.a
+*.lib
+
+# Ignore executables (Linux/Mac/Windows)
+*.exe
+# Specific binary name for your simulation
+wsn_baseline/wsn_baseline
+
+# --- Simulation Results ---
+# Huge files generated during runtime
+results/
+*.vec
+*.sca
+*.vci
+*.elog
+*.snapshot
+
+# --- IDE Settings ---
+# Project settings often contain local paths
+.settings/
+.metadata/
+*.prefs
+.cproject
+.project
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
